@@ -1,0 +1,148 @@
+{
+  "device": {
+    "name": "OAK-D-LITE",
+    "product": "OAK-D-LITE-AF",
+    "mx_id": "19443010611C147E00",
+    "usb_speed": "SUPER",
+    "platform": "RVC2",
+    "bootloader_version": "n/a (USB boot)",
+    "depthai_version": "3.13.0",
+    "imu_type": "BMI270",
+    "imu_firmware": "1.0.0",
+    "camera_sensors": {
+      "CAM_C": "OV7251",
+      "CAM_A": "IMX214",
+      "CAM_B": "OV7251"
+    }
+  },
+  "depthai_version": "3.13.0",
+  "command_line": [
+    "oak_recorder.py",
+    "--color-res",
+    "720p",
+    "--mono-res",
+    "400p",
+    "--codec",
+    "h265",
+    "--pcl-every",
+    "15",
+    "--duration",
+    "8",
+    "--output",
+    "recordings/test_720"
+  ],
+  "start_time": "2026-12-08T16:00:21.617",
+  "end_time": "2026-12-08T16:00:31.048",
+  "duration_s": 8.0,
+  "settings": {
+    "fps": 30,
+    "color_resolution": "720p",
+    "color_size": [
+      1280,
+      720
+    ],
+    "mono_resolution": "400p",
+    "mono_size": [
+      640,
+      400
+    ],
+    "depth_size": [
+      640,
+      360
+    ],
+    "depth_aligned_to": "CAM_A (undistorted)",
+    "depth_units": "mm",
+    "depth_png_compression": 1,
+    "pointcloud_every_n_depth_frames": 15,
+    "pointcloud_stride": 1,
+    "stereo_requested": {
+      "preset": "ROBOTICS",
+      "median_filter": "KERNEL_7x7",
+      "lr_check": true,
+      "subpixel": false,
+      "extended_disparity": false,
+      "confidence_threshold": 200,
+      "min_depth_mm": 200,
+      "max_depth_mm": 10000
+    },
+    "stereo_effective": {
+      "median_filter": "KERNEL_7x7",
+      "lr_check": true,
+      "lr_check_threshold": 10,
+      "subpixel": false,
+      "subpixel_fractional_bits": 3,
+      "extended_disparity": false,
+      "confidence_threshold": 200,
+      "max_disparity": 8192.0,
+      "min_depth_mm": 200,
+      "max_depth_mm": 10000
+    },
+    "encoders": {
+      "color": {
+        "codec": "h265",
+        "profile": "H265_MAIN",
+        "bitrate_kbps": 0,
+        "keyframe_frequency": 30,
+        "num_b_frames": 0,
+        "frame_rate": 30.0
+      },
+      "left": {
+        "codec": "h265",
+        "profile": "H265_MAIN",
+        "bitrate_kbps": 0,
+        "keyframe_frequency": 30,
+        "num_b_frames": 0,
+        "frame_rate": 30.0
+      },
+      "right": {
+        "codec": "h265",
+        "profile": "H265_MAIN",
+        "bitrate_kbps": 0,
+        "keyframe_frequency": 30,
+        "num_b_frames": 0,
+        "frame_rate": 30.0
+      }
+    },
+    "imu": {
+      "type": "BMI270",
+      "rate_hz": 100
+    },
+    "stats_interval_s": 1.0,
+    "preview": true
+  },
+  "frames_per_stream": {
+    "color": 248,
+    "left": 248,
+    "right": 249,
+    "depth": 247
+  },
+  "average_fps_per_stream": {
+    "color": 30.0,
+    "left": 30.005,
+    "right": 30.005,
+    "depth": 30.005
+  },
+  "dropped_frames_per_stream": {
+    "color": 0,
+    "left": 0,
+    "right": 0,
+    "depth": 0
+  },
+  "sequence_gaps_per_stream": {
+    "color": 0,
+    "left": 0,
+    "right": 0,
+    "depth": 0
+  },
+  "dropped_frames_note": "dropped = frames missing vs. the requested FPS (device-timestamp gaps). sequence_gaps = skipped sensor sequence numbers; larger than dropped when the sensor runs faster than requested (IMX214 in 4K mode runs ~30 FPS and frames are decimated).",
+  "status": "ok",
+  "depth_frames_skipped_disk_backlog": 0,
+  "pointclouds_saved": 17,
+  "imu_samples": 830,
+  "file_write_errors": 0,
+  "mp4_conversion": {
+    "color": "ok: 248 frames",
+    "left": "ok: 248 frames",
+    "right": "ok: 249 frames"
+  }
+}

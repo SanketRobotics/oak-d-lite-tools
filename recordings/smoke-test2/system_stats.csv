@@ -1,0 +1,2 @@
+host_timestamp,chip_temperature_c,leon_css_cpu_percent,leon_mss_cpu_percent,ddr_used_bytes,ddr_total_bytes,cmx_used_bytes,cmx_total_bytes,usb_speed
+2026-12-08T15:31:21,39.170406341552734,0.6471400260925293,0.374210000038147,92665856,349118079,2591744,2621440,UsbSpeed.SUPER

@@ -1,0 +1,4 @@
+id,test,time,true_mm,measured_mm,error_mm,error_pct,tolerance,result,distance_mm,temporal_std_mm,spatial_std_mm,fill_pct,points,tilt_deg,plane_rms_mm,plane_rms_1frame_mm,plane_p99_mm,inlier_pct,disparity_step_mm,notes
+1,E1 distance,2026-12-08T16:32:27,500.0,522.0,22.0,4.4,2%,FAIL,522.0,0.4,0.68,97.556,892,3.414,,,,,0.997,
+2,E3 flatness,2026-12-08T16:32:30,,0.342,,,5.2mm,PASS,523.939,,,,820,2.828,0.309,0.342,0.745,100.0,0.994,
+3,E1 distance,2026-12-08T16:32:33,500.0,522.0,22.0,4.4,2%,FAIL,522.0,0.18,0.695,78.667,746,3.745,,,,,0.997,

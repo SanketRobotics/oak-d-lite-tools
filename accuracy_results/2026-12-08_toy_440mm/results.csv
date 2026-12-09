@@ -1,0 +1,3 @@
+id,test,time,true_mm,measured_mm,error_mm,error_pct,tolerance,result,distance_mm,temporal_std_mm,spatial_std_mm,fill_pct,points,tilt_deg,plane_rms_mm,plane_rms_1frame_mm,plane_p99_mm,inlier_pct,disparity_step_mm,notes
+1,E1 distance,2026-12-08T16:49:21,440.0,462.0,22.0,5.0,2%,FAIL,462.0,0.879,5.508,81.254,774,79.883,,,,,0.781,
+2,E1 distance,2026-12-08T16:49:24,440.0,462.0,22.0,5.0,2%,FAIL,462.0,0.616,4.905,78.957,766,9.127,,,,,0.781,

@@ -1,0 +1,74 @@
+{
+  "device": {
+    "name": "OAK-D-LITE",
+    "mx_id": "19443010611C147E00",
+    "usb_speed": "UsbSpeed.SUPER",
+    "os_version": "",
+    "bootloader_version": "None",
+    "camera_sensors": {
+      "CameraBoardSocket.CAM_C": "OV7251",
+      "CameraBoardSocket.CAM_A": "IMX214",
+      "CameraBoardSocket.CAM_B": "OV7251"
+    }
+  },
+  "settings": {
+    "depthai_version": "3.13.0",
+    "fps": 30,
+    "color_resolution": "1080p",
+    "color_size": [
+      1920,
+      1080
+    ],
+    "mono_resolution": "480p",
+    "mono_size": [
+      640,
+      480
+    ],
+    "stereo": {
+      "preset": "ROBOTICS",
+      "median_filter": "MedianFilter.KERNEL_7x7",
+      "left_right_check": true,
+      "subpixel": false,
+      "extended_disparity": false,
+      "confidence_threshold": 200,
+      "min_depth_mm": 200,
+      "max_depth_mm": 10000,
+      "align_to": "CAM_A"
+    },
+    "pointcloud_every_n_frames": 30,
+    "imu_present": true
+  },
+  "start_time": "2026-12-08T15:30:18",
+  "end_time": "2026-12-08T15:30:22",
+  "duration_seconds": 2.0,
+  "frames_per_stream": {
+    "color": 27,
+    "left": 27,
+    "right": 26,
+    "depth": 26
+  },
+  "encoded_packets": {
+    "color": 43,
+    "left": 44,
+    "right": 42
+  },
+  "dropped_frames": {
+    "color": 43,
+    "left": 39,
+    "right": 39,
+    "depth": 43
+  },
+  "average_fps": {
+    "color": 13.5,
+    "left": 13.5,
+    "right": 13.0,
+    "depth": 13.0
+  },
+  "device_timestamps_fps": {
+    "color": 29.954469206805783,
+    "left": 30.005701083205913,
+    "right": 30.005701083205913,
+    "depth": 30.005701083205913
+  },
+  "last_saved_depth_sequence": 77
+}

@@ -1,0 +1,17 @@
+target,true_mm,measured_mm,error_mm,error_pct,result_2pct
+toy nameplate,440,460.5,20.5,4.66,FAIL
+printed page (hand-held),500,522.0,22.0,4.4,FAIL
+orange battery front face,600,615.0,15.0,2.5,FAIL
+toy nameplate,1000,1042.0,42.0,4.2,FAIL
+orange battery front face,1000,1022.0,22.0,2.2,FAIL
+battery front face (same frame as toy),1000,1027.0,27.0,2.7,FAIL
+toy nameplate (same frame as battery),1000,1036.0,36.0,3.6,FAIL
+"red object front face (plain red, 52% fill)",1000,1027.0,27.0,2.7,FAIL
+red object front face (68% fill),600,597.0,-3.0,-0.5,PASS
+blue disc front face,600,593.0,-7.0,-1.17,PASS
+blue disc front face,1000,1018.0,18.0,1.8,PASS
+
+"by mark (excl. toy, page)","600 mm: mean 601.7 (+0.3%), range 593-615 -> PASS","1000 mm: mean 1023.5 (+2.4%), range 1018-1027 -> FAIL (marginal)"
+1000 mm mark verified,user re-measured: 1000 mm
+verdict,"E1 PASS at 0.6 m, marginal FAIL at 1.0 m: error grows with distance (~0% -> +2.4%). Camera-side; recalibration recommended."
+empirical fit 0.6-1.0 m only,measured = 1.0517 * true -29.3 mm (do not extrapolate)
